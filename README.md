@@ -8,7 +8,7 @@ The simulation loop is just-in-time compiled using `numba`, which makes performa
 
 
 ## Installation
-The package requires a Python version between 3.10 and 3.14.
+The package requires Python version 3.11 or later.
 Install from the PyPI repository:
 ```
 pip install sponet
